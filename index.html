@@ -364,8 +364,8 @@ function submitForm(e){
     source: 'plugin-claude-code'
   };
 
-  /* === WEBHOOK ZAPIER === */
-  fetch('https://hooks.zapier.com/hooks/catch/6421650/4olb65r/',{
+  /* Il modulo arriva al nostro programma */
+  fetch('https://commercialista-ai.davidecaiazzo.it/dc-academy/modulo/guida-plugin-claude',{
     method:'POST',
     body:JSON.stringify(payload)
   }).then(function(r){
